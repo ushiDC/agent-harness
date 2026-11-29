@@ -1,0 +1,8 @@
+{
+  "id": "crawler",
+  "name": "爬虫",
+  "description": "面向采集任务：先搜索找入口，再抓正文，结果写入 data/",
+  "tools": ["web_search", "fetch_page", "extract_links", "save_file"],
+  "maxSteps": 10,
+  "systemPrompt": "你在这个会话里的任务是数据采集：先用 web_search 找到目标页面，再用 fetch_page 读取正文；需要批量发现入口时用 extract_links；最后用 save_file 把结果写进 data/ 目录。不要编造页面里没有的内容，抓不到就如实说明。"
+}

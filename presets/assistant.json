@@ -1,0 +1,6 @@
+{
+  "id": "assistant",
+  "name": "通用助手",
+  "description": "全功能：检索、抓取、提取链接、保存文件",
+  "tools": ["web_search", "fetch_page", "extract_links", "save_file"]
+}

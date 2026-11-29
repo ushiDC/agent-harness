@@ -1,0 +1,13 @@
+{
+  "source": "https://www.baidu.com",
+  "crawled_at": "2026-11-29T12:21:43.935Z",
+  "note": "百度首页绝大部分内容由 JavaScript 动态渲染，静态 HTML 中仅存在 1 个 <a href> 链接，因此实际提取到的链接不足 10 条。",
+  "count": 1,
+  "links": [
+    {
+      "index": 1,
+      "text": "登录",
+      "url": "http://www.baidu.com/bdorz/login.gif?login&tpl=mn&u="
+    }
+  ]
+}

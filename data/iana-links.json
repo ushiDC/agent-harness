@@ -1,0 +1,33 @@
+{
+  "source": "https://www.iana.org/domains/example",
+  "fetched_at": "2026-11-29T13:46:34.249Z",
+  "total": 26,
+  "links": [
+    { "text": "", "url": "http://www.iana.org/" },
+    { "text": "Domains", "url": "http://www.iana.org/domains" },
+    { "text": "Protocols", "url": "http://www.iana.org/protocols" },
+    { "text": "Numbers", "url": "http://www.iana.org/numbers" },
+    { "text": "About", "url": "http://www.iana.org/about" },
+    { "text": "Instructions and Guides", "url": "http://www.iana.org/help" },
+    { "text": "IANA-managed Reserved Domains", "url": "http://www.iana.org/domains/reserved" },
+    { "text": "Special-Use Domain Names", "url": "http://www.iana.org/go/rfc6761" },
+    { "text": "Reserved Top Level DNS Names", "url": "http://www.iana.org/go/rfc2606" },
+    { "text": "Root Zone Registry", "url": "http://www.iana.org/domains/root" },
+    { "text": ".INT Registry", "url": "http://www.iana.org/domains/int" },
+    { "text": ".ARPA Registry", "url": "http://www.iana.org/domains/arpa" },
+    { "text": "IDN Repository", "url": "http://www.iana.org/domains/idn-tables" },
+    { "text": "Number Registries", "url": "http://www.iana.org/numbers/registries" },
+    { "text": "RIR Allocation Data", "url": "http://www.iana.org/numbers/allocations/" },
+    { "text": "Abuse Information", "url": "http://www.iana.org/help/abuse" },
+    { "text": "Time Zone Database", "url": "http://www.iana.org/time-zones" },
+    { "text": "News", "url": "http://www.iana.org/news" },
+    { "text": "Performance", "url": "http://www.iana.org/performance" },
+    { "text": "The Organization", "url": "http://www.iana.org/about/organization" },
+    { "text": "Archive", "url": "http://www.iana.org/archive" },
+    { "text": "Contact Us", "url": "http://www.iana.org/contact" },
+    { "text": "Public Technical Identifiers", "url": "https://pti.icann.org/" },
+    { "text": "ICANN", "url": "https://www.icann.org/" },
+    { "text": "Privacy Policy", "url": "https://www.icann.org/privacy/policy" },
+    { "text": "Terms of Service", "url": "https://www.icann.org/privacy/tos" }
+  ]
+}
